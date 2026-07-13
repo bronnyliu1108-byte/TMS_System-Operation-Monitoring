@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node -e \"console.log('Static demo: no build step required')\"",
+    "start": "node server.js"
+  }
+}

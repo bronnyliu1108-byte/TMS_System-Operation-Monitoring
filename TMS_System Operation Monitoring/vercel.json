@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/system-monitoring/:path*",
+      "destination": "/index.html"
+    }
+  ]
+}
